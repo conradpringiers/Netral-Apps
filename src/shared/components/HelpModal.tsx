@@ -184,32 +184,41 @@ const docSyntaxReference = [
     ],
   },
   {
-    category: 'Blocks',
+    category: 'Components',
     icon: '🧩',
     items: [
-      { name: 'Quote', syntax: '> Important quote', description: 'Block quote' },
-      { name: 'Code', syntax: '```\ncode\n```', description: 'Code block' },
-      { name: 'Image', syntax: '![desc](url)', description: 'Image with description' },
-      { name: 'Table', syntax: '| Col1 | Col2 |\n|------|------|\n| Val1 | Val2 |', description: 'Table' },
-      { name: 'Divider', syntax: '---', description: 'Horizontal rule' },
+      { name: 'Bigtitle', syntax: 'Bigtitle[Large Title]', description: 'Large centered title' },
+      { name: 'Feature', syntax: 'Feature[{🚀;Title;Description}]', description: 'Feature cards' },
+      { name: 'Stats', syntax: 'Stats[{100+;Label}]', description: 'Statistics display' },
+      { name: 'Column', syntax: 'Column[{Left}{Right}]', description: 'Two-column layout' },
+      { name: 'Timeline', syntax: 'Timeline[{2024;Event;Description}]', description: 'Chronological timeline' },
+      { name: 'Gallery', syntax: 'Gallery[{url;caption}]', description: 'Image grid' },
+      { name: 'Steps', syntax: 'Steps[{1;Step;Description}]', description: 'Numbered steps' },
+      { name: 'Metric', syntax: 'Metric[{📈;Value;Label;+15%}]', description: 'KPI cards' },
+      { name: 'Element', syntax: 'Element[{Title;Description;ImageURL}]', description: 'Cards with image' },
+      { name: 'Team', syntax: 'Team[{Name;Role;PhotoURL;Bio}]', description: 'Team profiles' },
+      { name: 'List', syntax: 'List[{✅;Item}]', description: 'Icon list' },
+      { name: 'Progress', syntax: 'Progress[75;Label]', description: 'Progress bar' },
+      { name: 'Image', syntax: 'Image[https://.../image.jpg]', description: 'Full-width image' },
+      { name: 'Video', syntax: 'Video[https://...]', description: 'Embedded video' },
+      { name: 'Code', syntax: 'Code[javascript; ...]', description: 'Code block' },
+      { name: 'Divider', syntax: 'Divider[line]', description: 'Visual divider (line, dots)' },
     ],
   },
   {
     category: 'Callouts',
     icon: '📌',
     items: [
-      { name: 'Info', syntax: 'Callout[info;Message]', description: 'Blue info block' },
-      { name: 'Warning', syntax: 'Callout[warning;Message]', description: 'Yellow warning block' },
-      { name: 'Success', syntax: 'Callout[success;Message]', description: 'Green success block' },
-      { name: 'Error', syntax: 'Callout[error;Message]', description: 'Red error block' },
+      { name: 'Warn', syntax: 'Warn[Message]', description: 'Warning callout' },
+      { name: 'Def', syntax: 'Def[Message]', description: 'Info / definition callout' },
+      { name: 'Quote', syntax: 'quote[Text]', description: 'Styled blockquote' },
+      { name: 'Badge', syntax: 'Badge[New]', description: 'Colored tag' },
     ],
   },
   {
     category: 'Advanced',
     icon: '🔗',
     items: [
-      { name: 'Footnote ref', syntax: 'Text[^1]', description: 'Superscript footnote reference' },
-      { name: 'Footnote def', syntax: '[^1]: Explanation text', description: 'Footnote at bottom' },
       { name: 'TOC', syntax: '(auto)', description: 'Auto-generated when 3+ sections' },
     ],
   },
@@ -371,8 +380,8 @@ Rules:
 - First line: --- Document title
 - Then Theme[Modern] (or any of the 13 themes).
 - Use --- Section title for main parts and -- Subsection for subsections.
-- Use Markdown: # headings, **bold**, *italic*, lists, tables, > quotes and \`\`\` code blocks.
-- Add Callout[info;...], Callout[warning;...], Callout[success;...] and Callout[error;...] for important points.
+- Keep prose as Markdown: # headings, **bold**, *italic*, bullet and numbered lists, links.
+- Enrich with directives: Warn[], Def[], quote[], Feature[], Stats[], Column[], Timeline[], Gallery[], List[], Steps[], Metric[], Image[], Video[], Code[], Progress[], Badge[], Divider[].
 - Clear, professional structure, ready for PDF export.
 - Output only the Netral Doc syntax, with no explanation.`,
 
@@ -452,7 +461,7 @@ function getQuickStart(mode: string) {
           <p className="text-muted-foreground">--- Introduction</p>
           <p className="text-muted-foreground">## Overview</p>
           <p className="text-muted-foreground">This is **bold** and *italic* text.</p>
-          <p className="text-muted-foreground">Callout[info;Important information]</p>
+          <p className="text-muted-foreground">Def[Important information]</p>
         </>
       );
     case 'luate':

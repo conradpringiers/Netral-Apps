@@ -189,51 +189,74 @@ function hello() {
 
 // Doc mode snippets (documents)
 const docSnippets: Record<string, string> = {
-  'section': `--- Section Title`,
-  'subsection': `-- Subsection`,
-  'h1': `# Main Heading`,
-  'h2': `## Subheading`,
-  'h3': `### Heading level 3`,
-  'h4': `#### Heading level 4`,
-  'bold': `**bold text**`,
-  'italic': `*italic text*`,
-  'strike': `~~strikethrough~~`,
-  'highlight': `==highlighted text==`,
-  'list': `- First item
-- Second item
-- Third item`,
-  'numbered': `1. First item
-2. Second item
-3. Third item`,
-  'quote': `> Important quote`,
-  'code': `\`\`\`javascript
-// Your code here
-\`\`\``,
-  'inline': `\`inline code\``,
-  'link': `[link text](https://url.com)`,
-  'image': `![description](https://url.com/image.jpg)`,
-  'table': `| Column 1 | Column 2 | Column 3 |
-|----------|----------|----------|
-| Value 1  | Value 2  | Value 3  |
-| Value A  | Value B  | Value C  |`,
-  'divider': `---`,
-  'checkbox': `- [ ] To do
+  'Title': `--- My Document`,
+  'Theme': `Theme[Modern]`,
+  'Section': `--- Section Title`,
+  'Subsection': `-- Subsection Title`,
+  'Heading 1': `# Heading`,
+  'Heading 2': `## Heading`,
+  'Heading 3': `### Heading`,
+  'Bold': `**bold text**`,
+  'Italic': `*italic text*`,
+  'Strike': `~~strikethrough~~`,
+  'Highlight': `==highlighted text==`,
+  'Inline code': `\`inline code\``,
+  'Link': `[text](https://url.com)`,
+  'Bullet list': `- First item
+- Second item`,
+  'Numbered list': `1. First item
+2. Second item`,
+  'Checkbox': `- [ ] To do
 - [x] Done`,
-  'note': `> **📝 Note:** Important information`,
-  'warn': `> **⚠️ Warning:** Warning message`,
-  'success': `> **✅ Success:** Operation succeeded`,
-  'info': `> **ℹ️ Info:** Useful information`,
-  'definition': `**Term**
-: Definition of the term`,
-  'footnote': `Text with note[^1]
-
-[^1]: Footnote content`,
-  'abbr': `*[HTML]: HyperText Markup Language`,
-  'toc': `[[toc]]`,
-  'Info callout': `Callout[info;This is important information to remember.]`,
-  'Warning callout': `Callout[warning;Warning: this action is irreversible!]`,
-  'Success callout': `Callout[success;Operation completed successfully!]`,
-  'Error callout': `Callout[error;An error occurred during processing.]`,
+  'Bigtitle': `Bigtitle[Large Centered Title]`,
+  'Image': `Image[https://picsum.photos/800/400?random={{random}}]`,
+  'Video': `Video[https://www.youtube.com/watch?v=dQw4w9WgXcQ]`,
+  'Code': `Code[javascript;
+console.log('Hello');
+]`,
+  'Column': `Column[
+{Left content}
+{Right content}
+]`,
+  'Feature': `Feature[
+{🚀;Title;Description}
+{⚡;Title;Description}
+]`,
+  'Stats': `Stats[
+{100+;Label}
+{50K;Label}
+]`,
+  'List': `List[
+{✅;First item}
+{❌;Second item}
+]`,
+  'Timeline': `Timeline[
+{2024;Event;Description}
+{2025;Event;Description}
+]`,
+  'Gallery': `Gallery[
+{https://picsum.photos/400/300?random={{random}};Caption}
+{https://picsum.photos/400/300?random={{random}};Caption}
+]`,
+  'Progress': `Progress[75;Label]`,
+  'Steps': `Steps[
+{1;Step;Description}
+{2;Step;Description}
+]`,
+  'Metric': `Metric[
+{📈;12.5K;Label;+15%}
+]`,
+  'Element': `Element[
+{Title;Description;https://image.url}
+]`,
+  'Team': `Team[
+{Name;Role;https://avatar.url;Bio}
+]`,
+  'Warn': `Warn[Warning message here]`,
+  'Def': `Def[Info message here]`,
+  'Quote': `quote[Your quote here]`,
+  'Badge': `Badge[New]`,
+  'Divider': `Divider[line]`,
 };
 
 // Luate mode snippets (exams & quizzes)

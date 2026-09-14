@@ -220,31 +220,48 @@ Netral Doc creates professional documents optimized for PDF export via the brows
 | Section | `--- Section Title` | Top-level section (level 1) |
 | Subsection | `-- Subsection Title` | Subsection (level 2) |
 
-### Content (standard Markdown)
+### Prose (shared Markdown)
+
+Keep lightweight Markdown for prose, exactly like the other tools:
 
 - Headings (`#`, `##`, `###`, …)
 - Bold, italic, strikethrough, inline code
 - Bullet, numbered and task lists
-- Links and images (`![alt](url)`)
-- Blockquotes (`> quote`)
-- Code blocks (triple backticks)
-- Tables
-- Horizontal rules (`---`)
+- Links
+
+### Components
+
+| Directive | Example | Description |
+|-----------|---------|-------------|
+| Bigtitle | `Bigtitle[Large Title]` | Large centered title |
+| Feature | `Feature[{🚀;Title;Description}]` | Feature cards |
+| Stats | `Stats[{100+;Label}]` | Statistics display |
+| Column | `Column[{Left}{Right}]` | Two-column layout |
+| Timeline | `Timeline[{2024;Event;Description}]` | Chronological timeline |
+| Gallery | `Gallery[{url;caption}]` | Image grid |
+| List | `List[{✅;Item}]` | Icon list |
+| Steps | `Steps[{1;Title;Description}]` | Numbered steps |
+| Metric | `Metric[{📈;Value;Label;+15%}]` | KPI cards |
+| Element | `Element[{Title;Description;ImageURL}]` | Cards with image, title, text |
+| Team | `Team[{Name;Role;PhotoURL;Bio}]` | Team profiles |
+| Progress | `Progress[75;Label]` | Progress bar (0–100) |
+| Image | `Image[https://.../image.jpg]` | Full-width image |
+| Video | `Video[https://...]` | Embedded video |
+| Code | `Code[javascript; ...]` | Code block with language label |
 
 ### Callouts
 
 ```
-Callout[info;This is an informational message.]
-Callout[warning;Be careful with this operation.]
-Callout[success;Operation completed successfully!]
-Callout[error;An error occurred during processing.]
+Warn[Be careful with this operation.]
+Def[This is an informational message.]
+quote[Simplicity is the ultimate sophistication.]
+Badge[New Feature]
 ```
 
-Types: `info` (blue), `warning` (yellow), `success` (green), `error` (red).
+`Warn` (warning) · `Def` (info / definition) · `quote` (styled quote) · `Badge` (colored tag).
 
 ### Advanced
 
-- Footnotes: `Text[^1]` + `[^1]: explanation`
 - Table of contents is auto-generated when there are 3+ sections
 
 ### PDF export

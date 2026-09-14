@@ -64,7 +64,7 @@ Stats[
 ```
 
 ### 🟢 Netral Doc
-Create **structured documents** with sections, callouts, tables, and export to PDF or `.netdoc` files.
+Create **structured documents** with sections, components, and export to PDF or `.netdoc` files.
 
 ```
 --- Project Report
@@ -74,7 +74,7 @@ Theme[Latte]
 ## Overview
 This document summarizes the project progress...
 
-Callout[info;All milestones have been completed on time.]
+Def[All milestones have been completed on time.]
 ```
 
 ### 🟦 Netral Calus

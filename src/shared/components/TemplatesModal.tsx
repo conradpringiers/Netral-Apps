@@ -683,7 +683,7 @@ Theme[Modern]
 
 # Rapport Q4 2024
 
-Callout[info;Ce rapport présente les résultats du quatrième trimestre 2024 et les perspectives pour 2025.]
+Def[Ce rapport présente les résultats du quatrième trimestre 2024 et les perspectives pour 2025.]
 
 ## Points clés
 
@@ -705,7 +705,7 @@ Callout[info;Ce rapport présente les résultats du quatrième trimestre 2024 et
 | EBITDA | 480K€ | 620K€ | +29% |
 | Clients actifs | 8 500 | 9 700 | +14% |
 
-Callout[success;L'objectif annuel de 10M€ de CA a été dépassé avec un total de 10.2M€.]
+Def[L'objectif annuel de 10M€ de CA a été dépassé avec un total de 10.2M€.]
 
 ---
 
@@ -728,7 +728,7 @@ Signature d'un accord cadre avec GlobalCorp pour une valeur de 1.5M€ sur 3 ans
 
 ## Perspectives 2025
 
-> Notre objectif pour 2025 est d'atteindre 15M€ de CA avec une marge EBITDA de 25%.
+quote[Notre objectif pour 2025 est d'atteindre 15M€ de CA avec une marge EBITDA de 25%.]
 
 ### Priorités stratégiques
 
@@ -737,7 +737,7 @@ Signature d'un accord cadre avec GlobalCorp pour une valeur de 1.5M€ sur 3 ans
 3. **International** — Entrée sur le marché UK et Nordique
 4. **Talent** — Recrutement de 30 collaborateurs
 
-Callout[warning;Les projections sont soumises aux conditions macroéconomiques et aux risques identifiés en annexe.]
+Warn[Les projections sont soumises aux conditions macroéconomiques et aux risques identifiés en annexe.]
 `,
   },
   {
@@ -787,7 +787,7 @@ Theme[Ocean]
 
 ### 1. Bilan Sprint S12
 
-Callout[success;Sprint S12 terminé avec 85% des stories livrées (17/20).]
+Def[Sprint S12 terminé avec 85% des stories livrées (17/20).]
 
 Les 3 stories non terminées ont été reportées au sprint S13 en priorité.
 
@@ -797,7 +797,7 @@ Pierre a présenté le nouveau module de reporting. Retour positif de l'équipe.
 
 ### 3. Points bloquants
 
-Callout[warning;L'API partenaire présente des latences importantes (>2s) impactant la feature de synchronisation.]
+Warn[L'API partenaire présente des latences importantes (>2s) impactant la feature de synchronisation.]
 
 **Action :** Pierre contacte l'équipe technique du partenaire avant vendredi.
 
@@ -893,7 +893,7 @@ Theme[Latte]
 
 # Contexte et objectifs
 
-Callout[info;Ce document présente la proposition de refonte de la plateforme interne pour l'exercice 2025-2026.]
+Def[Ce document présente la proposition de refonte de la plateforme interne pour l'exercice 2025-2026.]
 
 ## Problématique
 
@@ -921,7 +921,7 @@ La plateforme actuelle souffre de :
 | 3 | Développement | 10 semaines |
 | 4 | Tests & déploiement | 4 semaines |
 
-Callout[warning;Le périmètre pourra évoluer après la phase de cadrage.]
+Warn[Le périmètre pourra évoluer après la phase de cadrage.]
 
 ---
 
@@ -943,7 +943,7 @@ Callout[warning;Le périmètre pourra évoluer après la phase de cadrage.]
 - [ ] Résistance au changement des utilisateurs
 - [ ] Dépassement budgétaire
 
-Callout[success;Un comité de pilotage hebdomadaire permettra de suivre l'avancement et de lever les blocages rapidement.]
+Def[Un comité de pilotage hebdomadaire permettra de suivre l'avancement et de lever les blocages rapidement.]
 
 ---
 
