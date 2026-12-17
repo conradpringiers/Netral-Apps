@@ -8,6 +8,8 @@
 # Netral — This is the old repo (ARCHIVED)
 Hello, Netral has undergone a complete upgrade called “Neo.” Given the scope of this update, a new repository has been created for this purpose, and this one will be archived. The old Netral, as well as the website, will of course remain available and usable.
 
+[New Repo](https://github.com/conradpringiers/Netral-neo)
+
 
 ---
 
