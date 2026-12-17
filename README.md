@@ -5,11 +5,9 @@
   <img src="https://img.shields.io/badge/Vite-5-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite" />
 </p>
 
-# Netral — Create Without Limits
+# Netral — This is the old repo (ARCHIVED)
+Hello, Netral has undergone a complete upgrade called “Neo.” Given the scope of this update, a new repository has been created for this purpose, and this one will be archived. The old Netral, as well as the website, will of course remain available and usable.
 
-**Netral** is a browser-based suite of creative tools that turns simple, human-readable syntax into beautiful websites, presentations, and documents — no design skills or complex code required.
-
-> Write text. Get a polished result. Instantly.
 
 ---
 
